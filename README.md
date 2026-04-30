@@ -1,10 +1,10 @@
-# 🧠 Personal Memory Engine
+#  Personal Memory Engine
 
 **Personal Memory Engine** is a local, privacy-first Retrieval-Augmented Generation (RAG) system tailored for your personal notes and files. It allows you to search through your local files—like Markdown notes, text documents, PDFs, and even images—using natural language. 
 
 All processing, embedding, and answering is done entirely offline on your machine using [Ollama](https://ollama.com/), ensuring your personal data never leaves your computer.
 
-## ✨ Features
+##  Features
 
 - **Local & Private:** Everything runs offline on your machine using Ollama and ChromaDB.
 - **Natural Language Search:** Ask questions about your notes like you would ask a person (e.g., *"What did I write about focus last year?"*).
@@ -20,7 +20,7 @@ All processing, embedding, and answering is done entirely offline on your machin
 - **Frontend / UI:** Streamlit
 - **File Processing:** Watchdog (folder monitoring), PyPDF (PDFs), Tesseract/Pillow (Images)
 
-## 📋 Prerequisites
+##  Prerequisites
 
 Before you begin, ensure you have the following installed:
 1. **Python 3.8+**
@@ -42,7 +42,7 @@ ollama pull llama3.1:8b  # or 'ollama pull mistral'
 ollama pull llava
 ```
 
-## 🚀 Installation
+## Installation
 
 1. **Clone the repository or navigate to the directory:**
    ```bash
@@ -60,14 +60,14 @@ ollama pull llava
    pip install -r requirements.txt
    ```
 
-## ⚙️ Configuration
+##  Configuration
 
 All settings are centralized in `config.py`. You can adjust:
 - `WATCH_FOLDER`: The directory where your notes are stored (e.g., `"./data/notes"` or `"C:/Users/YourName/Documents/Obsidian"`).
 - `LLM_MODEL`: The Ollama model you wish to use (default: `"llama3.1:8b"`).
 - Chunking settings (`CHUNK_SIZE`, `CHUNK_OVERLAP`) to control how your documents are split.
 
-## 🏃‍♂️ Usage
+##  Usage
 
 ### 1. The Web Interface
 To launch the search engine interface, run:
